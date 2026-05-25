@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Trolley | Build Your Store</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/css/intlTelInput.css">
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/intlTelInput.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/utils.js"></script> 
+  <link rel="stylesheet" href="./assets/style.css">
+
+</head>
+
+<body>
+
+<div class="container hero-section">
+    <div class="row ">
+
+        <!-- LEFT SIDE -->
+        <div class="col-lg-6 col-md-12 px-4">
+<h1 class="fw-bold " style="margin-bottom: 50px;">Registration</h1>
+
+<input type="text" id="name" class="form-control input_creat"  placeholder="store Owner Name*"
+>
+
+<input type="Email" id="Email" class="form-control input_creat"  placeholder="Email*"
+>
+
+<input type="tel" id="Phone Number" class="form-control input_creat"  placeholder="Phone Number*"
+>
+
+<input type="Password" id="Password" class="form-control input_creat"  placeholder="Password*"
+>
+
+<input type="Password" id="Confirm Password" class="form-control input_creat"  placeholder="Confirm Password*"
+>
+
+            <!-- Button -->
+            <button onclick="window.location.href='home.html'" class="btn btn-success mt-2" style="background-color: var(--primary); text-align: center; padding:15px 100px ;">
+                Continue →
+            </button>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="col-lg-6 col-md-12 mt-5 mt-lg-0">
+
+            <div class="img_register">
+                <img src="./assets/images/register.webp" class="img-fluid mb-3">
+
+             
+            </div>
+
+        </div>
+
+    </div>
+</div>
+<script>
+const inputs = document.querySelectorAll(".otp-input");
+inputs.forEach((input, index) => {
+    input.addEventListener("input", () => {
+        if (input.value.length === 1 && index < inputs.length - 1) {
+            inputs[index + 1].focus();
+        }
+    });
+
+    input.addEventListener("keydown", (e) => {
+        if (e.key === "Backspace" && input.value === "" && index > 0) {
+            inputs[index - 1].focus();
+        }
+    });
+});
+
+// Resend Timer
+let resendBtn = document.getElementById("resendBtn");
+let timer = 30; // 30 seconds
+let interval = setInterval(() => {
+  resendBtn.textContent = `Resend Code after: ${timer}s` // لكل الحالات
+
+    timer--;
+    if (timer < 0) {
+        clearInterval(interval);
+        resendBtn.textContent = "Resend Code after:";
+        resendBtn.disabled = false;
+    }
+}, 1000);
+
+resendBtn.addEventListener("click", () => {
+    // عند الضغط على resend يمكن إضافة وظيفة إرسال الكود
+    timer = 30;
+    resendBtn.disabled = true;
+    interval = setInterval(() => {
+    resendBtn.textContent = `Resend Code after: ${timer}s` // لكل الحالات
+
+        timer--;
+        if (timer < 0) {
+            clearInterval(interval);
+       resendBtn.textContent = `Resend Code after: ${timer}s` // لكل الحالات
+
+            resendBtn.disabled = false;
+        }
+    }, 1000);
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
