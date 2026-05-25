@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" href="assets/images/Etrolley (1).png"sizes="32x32">
+
+  <title>Blog</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Font (Unbounded - كل الأوزان) -->
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style1.css">
+   <!-- <link rel="stylesheet" href="assets/style2.css">  -->
+</head>
+
+<body>
+ <div id="navbar-placeholder"></div>
+
+<div class="container" >
+   <div class="title_blog">
+  <h1 class="fw-bold mb-4"
+    data-en="BLOG"
+    data-ar="المدونة">
+    BLOG
+</h1>
+
+<p class="blog-desc"
+   data-en="Our platform is designed to simplify the process of creating an online store or app, allowing you to focus on what you do best—selling your products and services."
+   data-ar="تم تصميم منصتنا لتبسيط عملية إنشاء متجر إلكتروني أو تطبيق، مما يسمح لك بالتركيز على ما تجيده وهو بيع منتجاتك وخدماتك.">
+    Our platform is designed to simplify the process of creating an online store or app, allowing you to focus on what you do best—selling your products and services.
+</p>
+</div>
+
+    <div class="row">
+        <!-- SIDEBAR -->
+        <div class="col-lg-4 sidebar-col">
+            <h2 class="fw-bold mb-3">Explore</h2>
+            <div>
+                <span class="category-tag" onclick="setActiveCategory(this)">E-commerce</span>
+                <span class="category-tag" onclick="setActiveCategory(this)">Technology</span>
+                <span class="category-tag" onclick="setActiveCategory(this)">Digital Marketing</span>
+                <span class="category-tag" onclick="setActiveCategory(this)">SEO</span>
+                <span class="category-tag" onclick="setActiveCategory(this)">Social Media</span>
+                <span class="category-tag" onclick="setActiveCategory(this)">WordPress</span>
+                <span class="category-tag" onclick="setActiveCategory(this)">CMS</span>
+            </div>
+            <hr>
+               <h2 class="fw-bold mb-3">Most Read</h2>
+            <div class="most-read-card d-flex">
+                <img src="./assets/images/How to Build a WordPress Website.png" alt="">
+                <div class="ms-3">
+                    <p class="mb-1 fw-bold">Top 10 Reasons Why E-commerce Design Is Important</p>
+                    <small class="text-muted">19 Oct 2025</small>
+                </div>
+            </div>
+
+            <div class="most-read-card d-flex">
+                <img src="./assets/images/How to Build a WordPress Website.png" alt="">
+                <div class="ms-3">
+                    <p class="mb-1 fw-bold">Top 10 Reasons Why E-commerce Design Is Important</p>
+                    <small class="text-muted">19 Oct 2025</small>
+                </div>
+            </div>
+
+            <div class="most-read-card d-flex">
+                <img src="./assets/images/How to Build a WordPress Website.png" alt="">
+                <div class="ms-3">
+                    <p class="mb-1 fw-bold">Top 10 Reasons Why E-commerce Design Is Important</p>
+                    <small class="text-muted">19 Oct 2025</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOG POSTS -->
+        <div class="col-lg-8">
+            <div class="row g-4">
+                <!-- Blog Card -->
+                <div class="col-md-6">
+                    <div class="blog-card">
+                        <img src="./assets/images/Advanced SEO Techniques to Improve Search Rankings.png" alt="">
+                        <div class="p-2">
+                            <span class="blog-category">E-commerce</span>
+                            <h5 class="fw-bold">Top 10 Reasons Why E-commerce Design Is Important</h5>
+                            <div class="d-flex justify-content-between mt-2">
+                                <div>
+                                    <img src="./assets/images/Etrolley (1).png" style="width: 20px;">
+                                    <span class="blog-author"> E-trolley team</span>
+                                </div>
+                                <span class="blog-date">11 Feb 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat Cards (more cards can be added) -->
+                <div class="col-md-6">
+                    <div class="blog-card">
+                        <img src="./assets/images/Advanced SEO Techniques to Improve Search Rankings.png" alt="">
+                        <div class="p-2">
+                            <span class="blog-category">E-commerce</span>
+                            <h5 class="fw-bold">Top 10 Reasons Why E-commerce Design Is Important</h5>
+                            <div class="d-flex justify-content-between mt-2">
+                                <span class="blog-author">By: Emily John</span>
+                                <span class="blog-date">11 Feb 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+     <div class="col-md-6">
+                    <div class="blog-card">
+                        <img src="./assets/images/Advanced SEO Techniques to Improve Search Rankings.png" alt="">
+                        <div class="p-2">
+                            <span class="blog-category">E-commerce</span>
+                            <h5 class="fw-bold">Top 10 Reasons Why E-commerce Design Is Important</h5>
+                            <div class="d-flex justify-content-between mt-2">
+                                <span class="blog-author">By: Emily John</span>
+                                <span class="blog-date">11 Feb 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                     <div class="col-md-6">
+                    <div class="blog-card">
+                        <img src="./assets/images/Advanced SEO Techniques to Improve Search Rankings.png" alt="">
+                        <div class="p-2">
+                            <span class="blog-category">E-commerce</span>
+                            <h5 class="fw-bold">Top 10 Reasons Why E-commerce Design Is Important</h5>
+                            <div class="d-flex justify-content-between mt-2">
+                                <span class="blog-author">By: Emily John</span>
+                                <span class="blog-date">11 Feb 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- More blog cards here -->
+
+            </div>
+        </div>
+
+        <!-- MOST READ -->
+        <div class="col-lg-4 most-read-col side-box">
+         
+        </div>
+    </div>
+</div>
+
+
+<div id="footer-placeholder"></div>
+
+<button id="scrollTopBtn" class="scroll-top-btn">
+    <span class="btn-arrow">↑</span>
+    <span class="btn-text">TOP</span>
+</button>
+
+<script>
+    function setActiveCategory(element) {
+        const allTags = document.querySelectorAll('.category-tag');
+        allTags.forEach(tag => tag.classList.remove('active'));
+        element.classList.add('active');
+    }
+</script>
+
+  <script>
+fetch('footer.html')
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById('footer-placeholder').innerHTML = data;
+
+    //  أهم سطر
+    applyLang();
+  })
+  .catch(err => console.log("Footer load error:", err));
+</script>
+
+<!-- language -->
+  <script>
+   
+let lang = localStorage.getItem("lang") || "en";
+
+function applyLang() {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    const en = el.getAttribute("data-en");
+    const ar = el.getAttribute("data-ar");
+
+    el.textContent = (lang === "en" ? en : ar) || en;
+  });
+
+  document.documentElement.lang = lang;
+  document.body.dir = (lang === "ar") ? "rtl" : "ltr";
+
+  // حديث زر اللغة
+  const label = document.getElementById("langLabel");
+  if (label) {
+    label.textContent = (lang === "en") ? "English" : "العربية";
+  }
+}
+
+function switchLang() {
+  lang = (lang === "en") ? "ar" : "en";
+  localStorage.setItem("lang", lang);
+  applyLang();
+}
+
+document.addEventListener("DOMContentLoaded", applyLang); 
+function setLang(selectedLang) {
+  lang = selectedLang;
+  localStorage.setItem("lang", lang);
+  applyLang();
+}
+</script>
+<!-- navbar -->
+
+<script src="./home.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!--  srcoll botton  -->
+<script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+window.addEventListener("scroll", () => {
+    if (window.pageYOffset > 300) {
+        scrollBtn.classList.add("show");
+    } else {
+        scrollBtn.classList.remove("show");
+    }
+});
+
+scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+<!-- blogs -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    // عناصر نعمل لها animation عند السكروول
+    const animatedElements = document.querySelectorAll(
+        ".blog-card, .most-read-card"
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.classList.add("show");
+                }, index * 100); // تأخير بسيط احترافي
+            }
+        });
+    }, {
+        threshold: 0.1
+    });
+
+    animatedElements.forEach(el => observer.observe(el));
+});
+</script>
+</body>
+</html>

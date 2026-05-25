@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.process-section {
+  background: #000;
+  color: #fff;
+  padding: 80px 0;
+}
+
+.subtitle {
+  color: #888;
+  letter-spacing: 3px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 300;
+}
+
+.title span {
+  font-weight: 700;
+}
+</style>
+</head>
+
+<body>
+    
+
+<section class="process">
+  <div class="container text-center">
+
+    <!-- العنوان -->
+    <h6 class="subtitle">Our</h6>
+    <h2 class="title">
+      Creative <br>
+      <span>Process</span>
+    </h2>
+
+    <!-- الكروت -->
+    <div class="row mt-5 g-4 align-items-center">
+
+      <div class="col-md-3">
+        <div class="card-box">
+          <span>01</span>
+          <p>Analyze Your Goals</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-box">
+          <span>02</span>
+          <p>Create Your Show</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-box active">
+          <span>03</span>
+          <p>Content Recordings</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card-box">
+          <span>04</span>
+          <p>Publish & Grow</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- زر -->
+    <div class="circle-btn mt-5">
+      Let's Start
+    </div>
+
+    <!-- النص -->
+    <p class="desc mt-4">
+      At PS Studios, we help you analyze and build your show...
+    </p>
+
+  </div>
+</section>
+</body>
+</html>
+
+
+    <script>
+   const steps = document.querySelectorAll('.step');
+
+window.addEventListener('scroll', () => {
+  steps.forEach(step => {
+    const top = step.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+
+    if (top < screen - 100) {
+      step.style.opacity = 1;
+      step.style.transform = "translateY(0)";
+    }
+  });
+});
+
+</script>
+</body>
+
+
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+  body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.process {
+  padding: 120px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.step h2 {
+  font-size: 60px;
+  margin: 0;
+  opacity: 0.3;
+}
+
+.step h4 {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* زر دائري */
+.cta {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.circle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.circle-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+</style>
+<body>
+    
+
+<section class="process">
+  <div class="container">
+
+    <div class="steps">
+      <div class="step">
+        <h2>01</h2>
+        <h4>Analyze Your Goals</h4>
+      </div>
+
+      <div class="step">
+        <h2>02</h2>
+        <h4>Create Your Show</h4>
+      </div>
+
+      <div class="step">
+        <h2>03</h2>
+        <h4>Staffed Content Recordings</h4>
+      </div>
+
+      <div class="step">
+        <h2>04</h2>
+        <h4>Publish & Grow</h4>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="#" class="circle-btn">Let's Start</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+    <script>
+    const steps = document.querySelectorAll('.step');
+
+window.addEventListener('scroll', () => {
+  steps.forEach(step => {
+    const top = step.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+
+    if (top < screen - 100) {
+      step.style.opacity = 1;
+      step.style.transform = "translateY(0)";
+    }
+  });
+});</script>
+</body>
+
+
+</html>

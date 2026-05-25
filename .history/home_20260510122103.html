@@ -1,0 +1,1559 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Trolley | Build Your Store</title>
+<link rel="icon" type="image/png" href="assets/images/Etrolley (1).png"sizes="32x32">
+<!-- <link rel="icon" type="image/png" href="favicon-32x32.png" > -->
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+<!-- Google Font (FIXED كل الأوزان) -->
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Swiper -->
+=<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<!-- AOS Animation -->
+<link href="https://cdn.jsdelivr.net/npm/aos@3.0.0-beta.6/dist/aos.css" rel="stylesheet" />
+
+<!-- Slick Slider -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+<!-- Animate.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style1.css">
+<link rel="stylesheet" href="assets/style2.css">
+
+
+
+
+<!-- jQuery (قبل Slick) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Slick JS -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+  </head>
+  <body>
+      <main>
+
+ <div id="navbar-placeholder"></div>
+    <!-- HERO with Slider, QR, Mockup, Social -->
+      
+     <div class="main-container" style="margin-top: 90px;">
+<section class="hero position-relative">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+
+      <!-- LEFT / TEXT SECTION -->
+      <div class="col-lg-9 col-md-8 position-relative order-1 order-md-2">
+
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+          <div class="carousel-watermark">eTrolley</div>
+
+          <div class="carousel-inner position-relative w-100" style="min-height: 300px">
+
+            <div class="carousel-item active hero-slide">
+
+              <h1 class="hero-title"
+                data-en="Your store will be ready in no more than a minute."
+                data-ar="متجرك سيكون جاهزًا في أقل من دقيقة واحدة.">
+
+                Your store will be ready in <br />
+                 <!-- <br class="d-none d-md-block" /> -->
+                 no more than  a minute.
+                <!-- <br class="d-none d-md-block" /> -->
+               
+              </h1>
+
+              <div class="btn-wrapper mt-3">
+                <a href="price.html" class="btn btn-create">
+                  <span data-en="Build your store now" data-ar="بناء متجر الآن">
+                    Build your store now
+                  </span>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT / QR -->
+      <div class="col-lg-3 col-md-4 d-flex flex-column align-items-center align-items-md-start order-2 order-md-1">
+
+        <div class="qr-card mb-3">
+          <img src="./assets/images/image 7 (1).png" alt="QR" />
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <img src="./assets/images/grommet-icons_validate (1).png"
+               style="width:24px;height:24px;object-fit:contain" />
+
+          <small class="validation-text"
+            data-en="eTrolley is a platform officially validated by the Qatari Ministry of Communications."
+            data-ar="eTrolley هي منصة معتمدة رسميًا من وزارة الاتصالات القطرية.">
+            eTrolley is a platform officially validated...
+          </small>
+        </div>
+
+      </div>
+
+<div class="col-12 d-flex d-md-none justify-content-center align-items-center gap-8 order-3 mt-4">
+          <span  class="follow-text-mobile  " data-en="Follow" data-ar="تابع">Follow</span>
+          <div class="social-mobile d-flex gap-2 mt-4">
+              <a href="#" style=" font-size: 1.5rem;"><i class="bi bi-facebook"></i></a>
+              <a href="#" style=" font-size: 1.5rem;"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" style=" font-size: 1.5rem;"><i class="bi bi-linkedin"></i></a>
+              <a href="#" style=" font-size: 1.5rem;"><i class="bi bi-instagram"></i></a>
+          </div>
+</div>
+
+    </div>
+  </div>
+
+  <div class="social-fixed d-none d-lg-flex">
+<span class="follow-text"
+      data-en="Follow"
+      data-ar="تابع"
+      style="text-rendering: optimizeLegibility; font-family:'Unbounded'; margin-top: -40px;">
+    Follow
+</span>    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-twitter-x"></i></a>
+    <a href="#"><i class="bi bi-linkedin"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+  </div>
+</section>
+
+ <section class="steps-section py-5 px-4"> 
+ 
+    <div class="steps-wrapper">
+      <div class="d-flex align-items-center gap-3 flex-wrap ">
+        <img src="./assets/images/Group 109 (1).png" alt="icon" style="width: 100px" />
+        <h4  style="font-family:'Unbounded';" data-en="Build a store" data-ar="بناء متجر">Build a store</h4>
+      </div>
+
+        <h1 class="creative-title fw-bold  " >
+           <span class="outline-text"  data-en="OUR" data-ar="نحن">OUR</span>
+        </br>
+<span class="main-text" data-en="CREATIVE" data-ar="إبداعي">CREATIVE</span>
+<span class="sub-text" data-en="PROCESS" data-ar="العمل">PROCESS</span>
+        </h1>
+   
+
+      <div class="row g-4 align-items-stretch mt-1 mt-md-5"  >
+        <div class="col-lg-3 col-md-6 col-12 d-flex">
+          <div class="step-card p-4 position-relative d-flex flex-column justify-content-between flex-fill">
+            <div class="step-icon mb-2">
+              <img src="./assets/images/Group.png" />
+            </div>
+            <div class="step-number-outline">01</div>
+            <div class="step-content mt-auto">
+              <p class="custom-step-text mb-0" data-en="Analyze Your Goals" data-ar="تحليل أهدافك"> 
+                 <span>Analyze</span>
+                <span>Your</span>
+                <span>Goals</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12 d-flex">
+          <div class="step-card p-4 position-relative d-flex flex-column justify-content-between flex-fill" >
+            <div class="step-icon mb-2"><img src="./assets/images/Group (2).png" /></div>
+            <div class="step-number-outline">02</div>
+            <div class="step-content mt-auto">
+              <p class="custom-step-text mb-0"   data-en="Create Your Show" data-ar="إنشاء عرضك">
+                  <span>Create</span>
+  <span>Your</span>
+  <span>Show</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12 position-relative d-flex card_spaical">
+          <div class="step-card p-4 flex-fill d-flex flex-column justify-content-between" >
+            <div class="step-icon mb-2"><img src="./assets/images/Group 118.png" /></div>
+            <div class="step-number-outline">03</div>
+            <div class="step-content mt-auto">
+              <p class="custom-step-text mb-0" data-en="Launch Your Store" data-ar="إطلاق متجرك">
+                <span>Launch</span>
+                <span>Your</span>
+                <span>Store</span>
+              </p>
+            </div>
+
+            
+          </div>
+    
+          <div class="text-center w-100 desktop-only-btn" style="position: absolute; bottom: -50px; transform: translateY(50%); z-index: 10;">
+           <a href="#" class="circle-btn rounded-circle d-flex flex-column justify-content-center align-items-center mx-auto" >
+             <span>Let’s<br />Start</span>
+            </a>
+          </div>
+   
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12 d-flex">
+          <div class="step-card p-4 position-relative d-flex flex-column flex-fill">
+            <div class="step-icon mb-2">
+              <img src="./assets/images/Clip path group.png" /></div>
+            <div class="step-number-outline">04</div>
+            <div class="step-content mt-auto">
+             <p class="custom-step-text mb-0"  data-en="Create Your Show" data-ar="إنشاء عرضك">
+              <span>Create</span>
+              <span>Your</span>
+              <span>Show</span>
+             </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="img_text mb-20" >
+        <img src="./assets/images/Group 119.png" style="width: 200px" />
+        <div class="mt-3">
+          <p class="mb-0 text-muted"  data-en="Simple or Professional? Choose the plan that best suits your business, based on the level of features you require, then browse the ready-made designs and choose the one that suits you. All designs are available to all users at no additional charge. Or request your own custom design. Fill out the basic information and"
+            data-ar="بسيط أم احترافي؟ اختر الخطة التي تتناسب مع عملك، بناءً على مستوى الميزات التي تحتاجها، ثم تصفح التصميمات الجاهزة واختر تلك التي تناسبك. جميع التصميمات متوفرة لجميع المستخدمين دون رسوم إضافية. أو اطلب تصميمك المخصص. املأ المعلومات الأساسية و">
+            Simple or Professional? Choose the plan that best suits your
+              business, based on the level of features you require, then browse
+              the ready-made designs and choose the one that suits you. All
+              designs are available to all users at no additional charge. Or
+              request your own custom design. Fill out the basic information and
+              complete the payment in a quick and secure manner.
+        </div>
+      </div>
+    </div>
+ 
+</section>  
+
+
+ <!-- Info Section -->
+
+    <section class="icon-title-section-2  full-vision">
+     <!-- العنوان -->
+  <div class="vision-heading">
+    
+    <div class="d-flex justify-content-center align-items-center gap-3 text-center flex-wrap">
+      <p class="mb-0"
+         data-en="Our Vision for Your Success"
+         data-ar="رؤيتنا لنجاحك">
+        Our Vision for Your Success
+      </p>
+    </div>
+
+    <h3 class="fw-bold mb-5 text-center mt-3 px-4 px-md-0"
+        data-en="What Makes Us Different?"
+        data-ar="ما الذي يجعلنا مختلفين؟">
+      What Makes Us Different?
+    </h3>
+
+  </div>
+
+  <div  class="vision-slides-container">
+  <div class="slidee">
+    <div class="slide-inner bg-teal text-white">
+      <div class="custom-row">
+        <div class="image-wrapper-box">
+        <div class="image-container">
+          <img src="./assets/images/online-store-2.png" alt="Knowledge" />
+        </div>
+      </div>
+         <div class="content-container bg-teal text-white">
+          <h4 class="main-title" style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+            Deep Industry <br></h4>
+          <div class="bottom-content">
+            <p class="slide-number outline-white">01</p>
+            <div class="description-text" style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+              <p data-en="We don't just execute marketing campaigns—we understand industries, trends, and consumer behavior at a high level." data-ar="نحن لا نقوم فقط بتنفيذ الحملات التسويقية—we نفهم الصناعات والاتجاهات وسلوك المستهلك على مستوى عالٍ.">
+                We don't just execute marketing campaigns—we understand industries, trends, and consumer behavior at a high level.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="slidee">
+    <div class="slide-inner bg-white text-dark">
+      <div class="custom-row">
+         <div class="image-wrapper-box">
+        <div class="image-container">
+          <img src="./assets/images/online-store-2.png" alt="Knowledge" />
+        </div>
+      </div>
+        <div class="content-container bg-white text-dark">
+          <h4 class="main-title" style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;" data-en="Deep Industry Knowledge & Leadership" data-ar="المعرفة الصناعية العميقة والقيادة">Deep Industry <br> Knowledge<br> & Leadership</h4>
+          <div class="bottom-content">
+            <p class="slide-number outline-white">02</p>
+            <div class="description-text"style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+              <p data-en="We don't just execute marketing campaigns—we understand industries, trends, and consumer behavior at a high level." data-ar="نحن لا نقوم فقط بتنفيذ الحملات التسويقية—we نفهم الصناعات والاتجاهات وسلوك المستهلك على مستوى عالٍ.">
+                We don't just execute marketing campaigns—we understand industries, trends, and consumer behavior at a high level.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slidee">
+    <div class="slide-inner bg-teal text-white">
+      <div class="custom-row">
+         <div class="image-wrapper-box">
+        <div class="image-container">
+          <img src="./assets/images/online-store-2.png" alt="Knowledge" />
+        </div>
+      </div>
+        <div class="content-container bg-teal text-white">
+          <h4 class="main-title"style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;" data-en="Deep Industry Knowledge & Leadership" data-ar="المعرفة الصناعية العميقة والقيادة">Deep Industry <br> Knowledge &<br> Leadership</h4>
+          <div class="bottom-content">
+            <p class="slide-number outline-white">03</p>
+            <div class="description-text" style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+              <p data-en="We don't just execute marketing campaigns—we understand industries, trends, and consumer behavior at a high level." data-ar="نحن لا نقوم فقط بتنفيذ الحملات التسويقية—we نفهم الصناعات والاتجاهات وسلوك المستهلك على مستوى عالٍ.">
+                We don't just execute marketing campaigns—we understand industries, trends, and consumer behavior at a high level.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+<img class="fixed-left" src="./assets/images/Group 140.png" 
+style="width: 64px;" />
+
+<img class="fixed-left" src="./assets/images/Group 141.png" 
+style="width: 75px; left: 33px; z-index: -1;" />
+
+    <!-- <img  class="fixed-left"
+      src="./assets/images/Group 140.png"
+      style="width: 64px; position: absolute"
+    />
+    <img class="fixed-left"
+      src="./assets/images/Group 141.png"
+      style="width: 75px; position: absolute; left: 33px; z-index: -1"
+    /> -->
+
+  <div class="footer-reveal-wrapper">
+ <div class="services-section">
+     
+  <div class="section-header">
+    <div class="header-right">
+      <div class="d-flex align-items-center gap-3 flex-wrap mobile-header-top">
+        <img src="./assets/images/Group 107.png" alt="icon" style="width: 100px" />
+        <small class="unbounded-text" data-en="Additional" data-ar="إضافي">Additional</small>
+      </div>
+      <div class="title-row-mobile">
+        <h4 data-en="Services we provide" data-ar="الخدمات التي نقدمها">Services we provide</h4>
+        <span class="slide-indicator mobile-only" style="margin-left: auto;">1/4</span>
+      </div>
+    </div>
+    <div class="header-left">
+      <p class="description-text1" style="color: #ffffff;" data-en="Our support services are available in this section to help you manage your store and find everything you need in one place."
+       data-ar="تتوفر خدمات الدعم لدينا في هذا القسم لمساعدتك في إدارة متجرك والعثور على كل ما تحتاجه في مكان واحد.">
+        Our support services are available in this section to help you
+        manage your store and find everything you need in one place.
+      </p>
+      <span class="slide-indicator desktop-only">1/4</span>
+    </div>
+  </div>
+  
+
+      <div class="slider-container">
+        
+ <div class="services-slider">
+          <div class="service-card" >
+            <img
+              src="./assets/images/support marketing 1.png"
+              alt="Marketing"
+            />
+            <h5 >Marketing</h5>
+           <p data-en="Now that your store is ready for sale, add your products" data-ar="الآن أن متجرك جاهز للبيع، أضف منتجاتك">Now that your store is ready for sale, add your products</p>
+            <button class="learn-btn">
+              <span data-en="Learn More" data-ar="تعرف على المزيد">Learn More</span>
+            </button>
+          </div>
+
+          <div class="service-card">
+            <img src="./assets/images/support help 1.png" alt="Photography" />
+            <h5>Photography</h5>
+            <p data-en="Now that your store is ready for sale, add your products" data-ar="الآن أن متجرك جاهز للبيع، أضف منتجاتك">Now that your store is ready for sale, add your products</p>
+            <button class="learn-btn">
+              <span data-en="Learn More" data-ar="تعرف على المزيد">Learn More</span>
+            </button>
+          </div>
+
+          <div class="service-card">
+            <img src="./assets/images/image 23.png" alt="Support" />
+            <h5>Support</h5>
+            <p data-en="Now that your store is ready for sale, add your products" data-ar="الآن أن متجرك جاهز للبيع، أضف منتجاتك">Now that your store is ready for sale, add your products</p>
+            <button class="learn-btn">
+              <span data-en="Learn More" data-ar="تعرف على المزيد">Learn More</span>
+            </button>
+          </div>
+
+          <div class="service-card">
+            <img
+              src="./assets/images/support marketing 1.png"
+              alt="Social Media"
+            />
+            <h5>Social Media</h5>
+            <p data-en="Now that your store is ready for sale, add your products" data-ar="الآن أن متجرك جاهز للبيع، أضف منتجاتك">Now that your store is ready for sale, add your products</p>
+            <button class="learn-btn">
+              <span data-en="Learn More" data-ar="تعرف على المزيد">Learn More</span>
+            </button>
+          </div>
+
+          <div class="service-card">
+            <img
+              src="./assets/images/support marketing 1.png"
+              alt="Social Media"
+            />
+            <h5>Social Media</h5>
+            <p data-en="Now that your store is ready for sale, add your products" data-ar="الآن أن متجرك جاهز للبيع، أضف منتجاتك">Now that your store is ready for sale, add your products</p>
+            <button class="learn-btn">
+              <span data-en="Learn More" data-ar="تعرف على المزيد">Learn More</span>
+            </button>
+          </div>
+
+          <div class="service-card">
+            <img
+              src="./assets/images/support marketing 1.png"
+              alt="Social Media"
+            />
+            <h5>Social Media</h5>
+            <p data-en="Now that your store is ready for sale, add your products" data-ar="الآن أن متجرك جاهز للبيع، أضف منتجاتك">Now that your store is ready for sale, add your products</p>
+            <button class="learn-btn">
+              <span data-en="Learn More" data-ar="تعرف على المزيد">Learn More</span>
+            </button>
+          </div>
+          
+        </div>
+     
+       
+      </div>
+      
+    </div>
+   
+    <div class="container"></div>
+
+
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="row align-items-center mb-4">
+        <div class="col-md-6 text-md-start text-center">
+
+        <div class="success-header-wrapper">
+
+          <!-- ROW: image + small -->
+          <div class="d-flex align-items-center gap-3 flex-wrap">
+
+            <img src="./assets/images/Group 109 (1).png"
+                alt="icon"
+                style="width: 100px" />
+
+            <small class="lang-stack">
+              <span data-en="Success stories" data-ar="قصص النجاح">
+                Success stories
+              </span>
+            </small>
+
+          </div>
+
+          <!-- H2 تحتهم -->
+          <h2 class="section-title lang-stack"
+              style="text-rendering: optimizeLegibility; font-family:'Unbounded'; letter-spacing: 0em;">
+
+            <span data-en="Our Renowned Clients" data-ar="عملاؤنا المشهورون">
+              Our Renowned Clients
+            </span>
+
+          </h2>
+
+        </div>
+
+
+      </div>
+          <div
+            class="col-md-6"
+            style="display: flex; justify-content: space-between"
+          >
+            <p class="section-subtitle mb-0"style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;" 
+            data-en="Join the list of more than 500 brands that rely on Emskey" data-ar="انضم إلى قائمة أكثر من 500 علامة تجارية تعتمد على إمسكي">
+              Join the list of more than 500 brands that rely on Emskey
+            </p>
+
+            <!-- الأسهم المخصصة -->
+            <div class="custom-arrows d-flex gap-2">
+              <button class="slick-prev-custom">‹</button>
+              <button class="slick-next-custom">›</button>
+            </div>
+          </div>
+
+         <div class="logo-slider">
+  <div class="logo-track">
+    
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+
+    <!-- نسخة مكررة مرة واحدة فقط للـ loop -->
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+    <div class="logo-item"><img src="./assets/images/1222.png" /></div>
+
+  </div>
+</div>
+        </div>
+      </div>
+     
+    </section>
+
+    <section class="partners-section">
+      <div class="container">
+        <div class="row align-items-center "style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+         <div class="col-md-3 text-center partners-header">
+  <h3 class="m-0" data-en="Our Partners" data-ar="شركاؤنا">Our Partners</h3>
+</div>
+
+          <div class="col-md-9">
+            <!-- <div class="partners-slider"> -->
+              <div class="partners-scroll">
+                 <div class="partners-track">
+             <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+              <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+              <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+              <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+             <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+              <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+              <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+              <div class="partner-logo">
+                <img src="./assets/images/ss.png" alt="" />
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+      <section class="pt-5 pb-3 bg-white">
+        <img
+          src="./assets/images/Group444.png"
+          style="width: 100px; position: absolute"
+        />
+
+        <div class="container">
+          <div
+            class="header-wrapper d-flex justify-content-between align-items-start"
+          >
+            <div class="left-block">
+              <div class="d-flex align-items-center gap-3"style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+                <img
+                  src="./assets/images/Group 109 (1).png"
+                  alt="icon"
+                  style="width: 100px"
+                />
+                <small data-en="Select one" data-ar="اختر واحداً">Select one</small>
+              </div>
+
+              <h2  class="section-title mt-2"
+               style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;"
+                data-en="Distinctive Designs" data-ar="التصاميم الفريدة">Distinctive Designs</h2>
+            </div>
+
+            <div class="custom-arrows d-flex gap-2">
+              <button class="slick-prev-custom">‹</button>
+              <button class="slick-next-custom">›</button>
+            </div>
+          </div>
+          <!-- <div class="designs-slider"> -->
+            <div class="designs-scroll">
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+              <div class="card_design">
+                <img src="./assets/images/Ecommerce.png" alt="truck icon" />
+              </div>
+            </div>
+
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+
+            <div class="designs">
+              <h4
+                style="
+                  font-size: 16px;
+                  font-weight: 600;
+                  color: #000;
+                  margin: 0;
+                  text-rendering: optimizeLegibility;
+                    font-family:'Unbounded';
+                    letter-spacing: 0em;
+                "
+              >
+                Health &<br />Beauty
+              </h4>
+
+              <div class="card_design">
+                <img
+                  src="./assets/images/Ecommerce.png"
+                  alt="truck icon"
+                  style="width: 50px; height: 50px"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+
+      <!-- <section
+        style="
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 20vh;
+          margin-bottom: 20px;
+        "
+      > -->
+      <section style="margin-bottom: 0;">
+        <div
+          class="container"
+          style="
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          <!-- Support Box -->
+          <div class="support-box">
+            <!-- inside top-right image -->
+            <img
+              src="./assets/images/Vector (5).png"
+              alt="inside icon"
+              class="top-right-inside"
+            />
+
+            <div class="support-text" style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+              <div class="d-flex align-items-center gap-3 flex-wrap">
+                <img
+                  src="./assets/images/Group 109 (1).png"
+                  alt="icon"
+                  style="width: 100px"
+                />
+                <small data-en="Success stories" data-ar="قصص النجاح">Success stories</small>
+                <h2 data-en="Are you in need of assistance or have a question?" data-ar="هل تحتاج إلى مساعدة أو لديك سؤال؟">Are you in need of assistance <br />or have a question?</h2>
+              </div>
+            </div>
+
+            <div class="support-icons">
+              <a href="https://wa.me/"
+                ><img src="./assets/images/Group 86.png" alt="WhatsApp"
+              /></a>
+              <a href="tel:+123456789"
+                ><img src="./assets/images/Group 87.png" alt="Phone"
+              /></a>
+              <a href="mailto:support@example.com"
+                ><img src="./assets/images/Group 88.png" alt="Email"
+              /></a>
+            </div>
+          </div>
+
+          <!-- outside top-right image (should be outside the box) -->
+          <img
+            src="./assets/images/Group 138.png"
+            alt="outside icon"
+            class="top-right-outside"
+          />
+        </div>
+      </section>
+ 
+    
+    </div>
+
+     <div class="footer-sticky  " >
+  <div class="footer-trigger"></div>
+
+  <div class="footer-wrap">
+       <footer class="pt-5 pb-3 " style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+      <div class="container">
+        <div class="row g-4 align-items-start text-md-start">
+          <!-- Logo Column -->
+          <div class="col-md-3 footer-logo">
+            <img src="./assets/images/Etrolley (1).png" alt="Logo" />
+          </div>
+
+          <!-- Quick Links + Site Map Columns (center group) -->
+          <div class="col-md-6 footer-links">
+            <div class="row">
+              <!-- Quick Links -->
+              <div class="col-6">
+                <h5 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h5>
+                <ul>
+                 <li><a href="terms.html" data-en="Terms & Conditions" data-ar="الشروط والأحكام">Terms & Conditions</a></li>
+<li><a href="privacy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a></li>
+<li><a href="blogs.html" data-en="Blogs" data-ar="المدونات">Blogs</a></li>
+<li><a href="faqs.html" data-en="FAQs" data-ar="الأسئلة الشائعة">FAQs</a></li>
+                </ul>
+                <h5  class="social-f" style="margin-top: 45px" data-en="Social" data-ar="اجتماعي">Social</h5>
+                <div class="footer-social">
+                  <a href="#">
+                    <img src="./assets/images/instagram.svg.png" />
+                  </a>
+                  <a href="#">
+                    <img src="./assets/images/Frame 6.png" />
+                  </a>
+
+                  <a href="#">
+                    <img src="./assets/images/Frame 7.png" />
+                  </a>
+                  <a href="#">
+                    <img src="./assets/images/Frame 8.png" />
+                  </a>
+                </div>
+              </div>
+
+              <!-- Site Map -->
+              <div class="col-6">
+                <h5 data-en="Site Map" data-ar="خريطة الموقع">Site Map</h5>
+                <ul>
+                  <li><a href="/home.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                  <li><a href="/services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
+                  <li><a href="/prices.html" data-en="Prices" data-ar="الأسعار">Prices</a></li>
+                  <li><a href="/about.html" data-en="About Us" data-ar="معلومات عنا">About Us</a></li>
+                  <li><a href="/contact.html" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Column -->
+    <div class="col-md-3 footer-contact" >
+    <h5 class="kep-col"  data-en="Let's keep in touch" data-ar="لنبقَ على تواصل">Let's keep in touch</h5>
+    
+    <p>
+        <a href="tel:+97450888700" class="contact-link">
+            <img src="./assets/images/Group 22.png" alt="Phone" />
+            <span>+974 50888700</span> </a>
+    </p>
+
+    <p>
+        <a href="mailto:info@eartrolley.net" class="contact-link">
+            <img src="./assets/images/Group 23.png" alt="Email" />
+            <span data-en="info@eartrolley.net" data-ar="info@eartrolley.net">info@eartrolley.net</span> </a>
+    </p>
+
+    <p>
+        <a href="mailto:sales@eartrolley.net" class="contact-link">
+            <img src="./assets/images/Group 24.png" alt="Email" />
+            <span data-en="sales@eartrolley.net" data-ar="sales@eartrolley.net">sales@eartrolley.net</span> </a>
+    </p>
+</div>
+        </div>
+
+        <!-- Button -->
+       <a href="price.html"
+   class="footer-btn mt-3"
+   style="text-decoration: none;"
+   onmouseover="this.style.textDecoration='none'"
+   onmouseout="this.style.textDecoration='none'">
+  <span data-en="Build your store now" data-ar="بناء متجرك الآن">Build your store now</span>
+</a>
+        <!-- Bottom -->
+        <div class="footer-bottom mb-3           "     >
+          <p data-en="© 2025 Eartrolley | All Rights Reserved" data-ar="© 2025 Eartrolley | جميع الحقوق محفوظة">© 2025 Eartrolley | All Rights Reserved</p>
+          <p>
+            <a href="#" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a> /
+            <a href="#" data-en="Terms & Conditions" data-ar="الشروط والأحكام">Terms & Conditions</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+      <!-- كود الفوتر حقك كامل هنا بدون تغيير -->
+    
+  </div>
+</div >
+      </main>
+ 
+
+    
+    <!-- <div id="footer-placeholder"> </div> -->
+
+<button id="scrollTopBtn" class="scroll-top-btn"style="text-rendering: optimizeLegibility;  font-family:'Unbounded';letter-spacing: 0em;">
+    <span class="btn-arrow">↑</span>
+    <span class="btn-text" data-ar="الأعلى" data-en="TOP">TOP</span>
+</button>
+<!-- language -->
+
+ <script>
+   
+let lang = localStorage.getItem("lang") || "en";
+
+function applyLang() {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    const en = el.getAttribute("data-en");
+    const ar = el.getAttribute("data-ar");
+
+    el.textContent = (lang === "en" ? en : ar) || en;
+  });
+
+  document.documentElement.lang = lang;
+  document.body.dir = (lang === "ar") ? "rtl" : "ltr";
+
+  //  تحديث زر اللغة
+  const label = document.getElementById("langLabel");
+  if (label) {
+    label.textContent = (lang === "en") ? "English" : "العربية";
+  }
+}
+
+function switchLang() {
+  lang = (lang === "en") ? "ar" : "en";
+  localStorage.setItem("lang", lang);
+  applyLang();
+  initServicesSlider();
+}
+
+document.addEventListener("DOMContentLoaded", applyLang); 
+function setLang(selectedLang) {
+  lang = selectedLang;
+  localStorage.setItem("lang", lang);
+  applyLang();
+}
+
+
+</script>
+
+<!-- footer2 -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+  //  إيقاف الميزة في الجوال
+  if (window.innerWidth <= 768) {
+    console.log('📱 تم تعطيل الفوتر المتحرك في الجوال');
+    return;
+  }
+
+  const observerOptions = {
+    root: null,
+    rootMargin: '0px 0px -200px 0px',
+    threshold: 0.1
+  };
+
+  const footerObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      const footer = document.querySelector('.footer-sticky');
+      if (!footer) return;
+
+      if (entry.isIntersecting) {
+        footer.classList.add('reveal');
+      } else {
+        footer.classList.remove('reveal');
+      }
+    });
+  }, observerOptions);
+
+  const wrapper = document.querySelector('.footer-reveal-wrapper');
+  if (wrapper) {
+    footerObserver.observe(wrapper);
+  }
+
+});
+</script>
+<!-- botton -->
+<script>
+document.querySelectorAll('.circle-btn').forEach(btn => {
+
+  btn.addEventListener('mouseenter', e => {
+    const rect = btn.getBoundingClientRect();
+
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const percentX = x / rect.width;
+    const percentY = y / rect.height;
+
+    let transform = '';
+
+    //  من تحت
+    if (percentY > 0.75) {
+      transform = 'translateY(0)';
+      btn.style.setProperty('--start', 'translateY(100%)');
+    } 
+    //  من فوق
+    else if (percentY < 0.25) {
+      transform = 'translateY(0)';
+      btn.style.setProperty('--start', 'translateY(-100%)');
+    } 
+    //  من اليسار
+    else if (percentX < 0.25) {
+      transform = 'translateX(0)';
+      btn.style.setProperty('--start', 'translateX(-100%)');
+    } 
+    // من اليمين
+    else {
+      transform = 'translateX(0)';
+      btn.style.setProperty('--start', 'translateX(100%)');
+    }
+
+    const before = btn.querySelector('::before');
+
+    btn.style.setProperty('--end', transform);
+
+    btn.style.setProperty('--start', btn.style.getPropertyValue('--start'));
+
+    btn.style.setProperty('--end', transform);
+
+    btn.classList.add('hovered');
+  });
+
+  btn.addEventListener('mouseleave', () => {
+    btn.classList.remove('hovered');
+  });
+
+});
+</script>
+
+
+<!-- شرائح -->
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+const slides = gsap.utils.toArray(".slidee");
+let mm = gsap.matchMedia();
+
+mm.add("(max-width: 768px)", () => {
+  setupSlides(true);
+});
+
+mm.add("(min-width: 769px)", () => {
+  // --- إعدادات الديسكتوب (بدون حذف أي شيء) ---
+  setupSlides(false);
+});
+
+function setupSlides(isMobile) {
+  // إعادة ضبط السلايدات
+  slides.forEach((slide, i) => {
+    gsap.set(slide, { zIndex: i });
+  });
+
+ if (isMobile) {
+    return; // ❌ إيقاف GSAP animation بالكامل للجوال
+  }
+  // إخفاء السلايدات ما عدا الأول (تبدأ من الأسفل)
+  gsap.set(slides.slice(1), { yPercent: 100 });
+
+  const tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: ".vision-slides-container",
+      start: "top top",
+      end: () => "+=" + (window.innerHeight * (slides.length - 1)),      scrub: isMobile ? 0.6 : 1, // سرعة Scrub أخف قليلاً للجوال
+      pin: true,
+      
+      anticipatePin: 1,
+      invalidateOnRefresh: true, 
+    }
+  });
+
+  slides.forEach((slide, i) => {
+    if (i === 0) return;
+
+    tl.to(slide, {
+      yPercent: 0,
+      duration: 1,
+      ease: "none"
+    }, i - 1); 
+  });
+}
+</script>
+
+<script>
+
+const animatedElements = document.querySelectorAll(
+  '.section-title, .designs, .support-box, .support-text h2'
+);
+
+const scrollRevealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, {
+  threshold: 0.2
+});
+
+animatedElements.forEach(el => {
+  el.classList.add('animate-item');
+  scrollRevealObserver.observe(el);
+});
+</script>
+
+<!-- // ===== Slick Sliders ===== -->
+<script>
+$(document).ready(function () {
+
+  // ===== My Slider =====
+  $(".my-slider").slick({
+    slidesToShow: 5,
+    autoplay: true,
+    arrows: true,
+     
+    prevArrow: $(".slick-prev-custom"),
+    nextArrow: $(".slick-next-custom"),
+    responsive: [
+      { breakpoint: 992, settings: { slidesToShow: 3 } },
+      { breakpoint: 576, settings: { slidesToShow: 2 } }
+    ]
+  });
+
+
+  // ===== Partners Slider =====
+  $(".partners-slider").slick({
+    slidesToShow: 5,
+    infinite: true,
+    arrows: false,
+      rtl: true,
+      autoplay: true,
+    responsive: [
+      { breakpoint: 992, settings: { slidesToShow: 4 } },
+      { breakpoint: 768, settings: { slidesToShow: 3 } },
+      { breakpoint: 576, settings: { slidesToShow: 2 } }
+    ]
+  });
+
+
+  // ===== Designs Slider =====
+  $(".designs-slider").slick({
+    slidesToShow: 5,
+    autoplay: true,
+    autoplaySpeed: 1500,   
+  infinite: true,  
+    arrows: true,
+    
+    prevArrow: $(".slick-prev-custom2"),
+    nextArrow: $(".slick-next-custom2"),
+    responsive: [
+      { breakpoint: 992, settings: { slidesToShow: 3 } },
+      { breakpoint: 576, settings: { slidesToShow: 2 } }
+    ]
+  });
+
+
+  // ===== Services Slider =====
+ function initServicesSlider() {
+
+    const isRTL = document.body.getAttribute("dir") === "rtl";
+
+    if ($('.services-slider').hasClass('slick-initialized')) {
+      $('.services-slider').slick('unslick');
+    }
+
+    $(".services-slider").slick({
+      slidesToShow: 3,
+      slidesToScroll: 1,
+      autoplay: true,
+      autoplaySpeed: 1000,
+      arrows: true,
+      rtl: isRTL,
+      variableWidth: false,
+      responsive: [
+        { breakpoint: 992, settings: { slidesToShow: 2 } },
+        { breakpoint: 576, settings: { slidesToShow: 1 } }
+      ]
+    });
+  }
+
+  //  هنا المكان الصحيح للاستدعاء
+  initServicesSlider();
+
+   $(window).on('resize', function () {
+    $('.partners-slider, .designs-slider').slick('setPosition');
+  });
+
+  // ===== LOGO LOOP =====
+  const track = document.querySelector(".logo-track");
+
+  if (track) {
+    track.innerHTML += track.innerHTML;
+
+    let position = 0;
+
+    function move() {
+      position += 1;
+
+      if (position >= track.scrollWidth / 2) {
+        position = 0;
+      }
+
+      track.style.transform = `translateX(-${position}px)`;
+    }
+
+    setInterval(move, 20);
+  }
+  
+});
+</script>
+
+<!-- partner -->
+<script>
+$(document).ready(function () {
+
+  const track = document.querySelector(".partners-track");
+
+  if (!track) return;
+
+  // ننسخ العناصر عشان يصير loop
+  track.innerHTML += track.innerHTML;
+
+  let position = 0;
+
+ const isRTL = document.documentElement.dir === "rtl";
+
+function move() {
+  position += 1;
+
+  if (position >= track.scrollWidth / 2) {
+    position = 0;
+  }
+
+  if (isRTL) {
+    track.style.transform = `translateX(${position}px)`; 
+  } else {
+    track.style.transform = `translateX(-${position}px)`;
+  }
+}
+  setInterval(move, 20);
+
+});
+</script>
+<!-- dis -->
+<script>
+$(document).ready(function () {
+
+  const designs = document.querySelector('.designs-scroll');
+
+  if (!designs) return;
+
+  $(".slick-next-custom").on("click", function () {
+    designs.scrollBy({
+      left: 250,
+      behavior: "smooth"
+    });
+  });
+
+  $(".slick-prev-custom").on("click", function () {
+    designs.scrollBy({
+      left: -250,
+      behavior: "smooth"
+    });
+  });
+
+});
+</script>
+<!-- navbar -->
+<script>
+let lastScrollTop = 0;
+let firstLoad = true;
+
+fetch("navbar.html")
+  .then((response) => response.text())
+  .then((data) => {
+ document.getElementById("navbar-placeholder").innerHTML = data;
+
+setTimeout(() => {
+  applyLang();
+
+  const navbar = document.getElementById("navbar");
+  const toggler = document.querySelector(".navbar-toggler");
+  const menu = document.getElementById("mainNavbar");
+
+ window.addEventListener("scroll", function () {
+  let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+  const isMenuOpen = menu.classList.contains("show");
+
+  if (scrollTop > lastScrollTop && scrollTop > 80 && !isMenuOpen) {
+    navbar.classList.add("nav-hidden");
+  } else {
+    navbar.classList.remove("nav-hidden");
+  }
+
+  lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+});
+  // toggler
+  toggler.addEventListener("click", function () {
+    this.classList.toggle("active");
+  });
+
+  // click outside
+  document.addEventListener("click", function (e) {
+    if (
+      menu.classList.contains("show") &&
+      !menu.contains(e.target) &&
+      !toggler.contains(e.target)
+    ) {
+      menu.classList.remove("show");
+      toggler.classList.remove("active");
+    }
+  });
+
+}, 0);
+    //  تحويل الزر إلى X
+    toggler.addEventListener("click", function () {
+      this.classList.toggle("active");
+    });
+
+    //  إغلاق عند الضغط خارج القائمة
+    document.addEventListener("click", function (e) {
+      if (
+        menu.classList.contains("show") &&
+        !menu.contains(e.target) &&
+        !toggler.contains(e.target)
+      ) {
+        menu.classList.remove("show");
+        toggler.classList.remove("active");
+      }
+    });
+
+  });
+</script>
+
+<script>
+  // ===== Swiper Logo Loop =====
+  const logoSwiper = new Swiper(".my-logo-loop", {
+    loop: true,
+    slidesPerView: "auto",
+    spaceBetween: 30,
+    speed: 4000,
+    autoplay: { delay: 0, disableOnInteraction: false },
+    freeMode: true,
+    freeModeMomentum: false,
+  });
+
+  // ===== Intersection Observer for Slides ====
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const cards = document.querySelectorAll(".step-card");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+
+          // تأخير بسيط لكل كارد (stagger effect)
+          setTimeout(() => {
+            entry.target.classList.add("show");
+          }, index * 150);
+
+        }
+      });
+    },
+    {
+      threshold: 0.2
+    }
+  );
+
+  cards.forEach((card) => {
+    observer.observe(card);
+  });
+});
+</script>
+<!-- footer -->
+<!-- <script>
+const footer = document.querySelector("footer");
+const wrapper = document.querySelector(".footer-reveal-wrapper");
+
+// Observer للفوتر
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        footer.classList.add("visible");
+        wrapper.classList.add("reveal");
+
+        observer.unobserve(entry.target);
+      } else {
+        footer.classList.remove("visible");
+        wrapper.classList.remove("reveal");
+      }
+    });
+  },
+  {
+    threshold: 0.1, // يتحسس قبل وصول الفوتر للشاشة
+  }
+);
+
+// نراقب الفوتر
+observer.observe(footer);
+</script> -->
+
+<script>
+const footer = document.querySelector(".footer-sticky");
+
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY;
+  const triggerPoint = document.body.scrollHeight - window.innerHeight - 300;
+
+  if (scrollY > triggerPoint) {
+    footer.classList.add("reveal");
+  } else {
+    footer.classList.remove("reveal");
+  }
+});
+</script>
+
+<script>
+const designSectionItems = document.querySelectorAll(
+  '.section-title, .header-wrapper, .designs'
+);
+
+const designObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, {
+  threshold: 0.2
+});
+
+designSectionItems.forEach((el, index) => {
+  el.classList.add('reveal');
+
+  // تأخير للكروت فقط
+  if (el.classList.contains('designs')) {
+    el.style.transitionDelay = `${index * 0.1}s`;
+  }
+
+  designObserver.observe(el);
+});
+</script>
+
+<!--  srcoll botton  -->
+<script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+window.addEventListener("scroll", () => {
+    if (window.pageYOffset > 300) {
+        scrollBtn.classList.add("show");
+    } else {
+        scrollBtn.classList.remove("show");
+    }
+});
+
+scrollBtn.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@3.0.0-beta.6/dist/aos.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</body>
+  
+</html>
+
+
+
+

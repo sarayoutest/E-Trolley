@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>.steps-section {
+  position: relative;
+}
+
+.steps-wrapper {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.title-row img {
+  width: 100px;
+}
+
+.creative-title {
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1px #000;
+}
+
+.main-text {
+  display: block;
+}
+
+.sub-text {
+  display: inline-block;
+}
+
+/* GRID */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 60px;
+  align-items: stretch;
+}
+
+/* CARD */
+.step-card {
+  background: #fff;
+  padding: 25px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+  border-radius: 12px;
+}
+
+.step-card img {
+  width: 50px;
+}
+
+.step-number {
+  font-size: 60px;
+  font-weight: 700;
+  opacity: 0.1;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+}
+
+.step-card p {
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: auto;
+}
+
+/* CENTER CARD (BUTTON HOLDER) */
+.center-card {
+  position: relative;
+  transform: translateY(-20px);
+}
+
+/* BUTTON */
+.circle-btn {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* BOTTOM SECTION */
+.bottom-info {
+  margin-top: 80px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.bottom-info img {
+  width: 180px;
+}
+
+.bottom-info p {
+  color: #666;
+  max-width: 700px;
+}
+
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+@media (max-width: 992px) {
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .center-card {
+    transform: none;
+  }
+
+  .circle-btn {
+    position: relative;
+    bottom: auto;
+    margin-top: 20px;
+    transform: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .title-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bottom-info {
+    flex-direction: column;
+  }
+}</style>
+<body>
+  <section class="steps-section py-5 px-4">
+  <div class="steps-wrapper">
+
+    <!-- Header -->
+    <div class="header-block">
+      <div class="title-row">
+        <img src="./assets/images/Group 109 (1).png" alt="icon" />
+        <h4 data-en="Build a store" data-ar="بناء متجر">Build a store</h4>
+      </div>
+
+      <h1 class="creative-title">
+        <span class="outline-text" data-en="OUR" data-ar="نحن">OUR</span><br />
+        <span class="main-text" data-en="CREATIVE" data-ar="إبداعي">CREATIVE</span>
+        <span class="sub-text" data-en="PROCESS" data-ar="العمل">PROCESS</span>
+      </h1>
+    </div>
+
+    <!-- Cards -->
+    <div class="steps-grid">
+
+      <div class="step-card">
+        <img src="./assets/images/Group.png" />
+        <div class="step-number">01</div>
+        <p data-en="Analyze Your Goals" data-ar="تحليل أهدافك">
+          Analyze <br /> Your <br /> Goals
+        </p>
+      </div>
+
+      <div class="step-card">
+        <img src="./assets/images/Group (2).png" />
+        <div class="step-number">02</div>
+        <p data-en="Create Your Show" data-ar="إنشاء عرضك">
+          Create Your <br /> Show
+        </p>
+      </div>
+
+      <!-- Middle Card (with button) -->
+      <div class="step-card center-card">
+
+        <img src="./assets/images/Group 118.png" />
+        <div class="step-number">03</div>
+
+        <p data-en="Launch Your Store" data-ar="إطلاق متجرك">
+          Launch <br /> Your <br /> Store
+        </p>
+
+        <!-- Floating Button -->
+        <a href="#" class="circle-btn">
+          Let’s<br />Start
+        </a>
+      </div>
+
+      <div class="step-card">
+        <img src="./assets/images/Clip path group.png" />
+        <div class="step-number">04</div>
+        <p data-en="Create Your Show" data-ar="إنشاء عرضك">
+          Create Your <br /> Show
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Bottom Text -->
+    <div class="bottom-info">
+      <img src="./assets/images/Group 119.png" />
+
+      <p data-en="Simple or Professional? Choose the plan..."
+         data-ar="بسيط أم احترافي؟ اختر الخطة...">
+        Simple or Professional? Choose the plan that best suits your business...
+      </p>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
+
+

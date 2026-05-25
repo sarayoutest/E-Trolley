@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+.process-section {
+  padding: 100px 0;
+}
+
+/* العناوين */
+.subtitle {
+  color: #888;
+  letter-spacing: 3px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.title span {
+  display: block;
+}
+
+/* الكروت */
+.process-card {
+  background: linear-gradient(145deg, #111, #1a1a1a);
+  border-radius: 20px;
+  padding: 50px 20px;
+  position: relative;
+  transition: 0.4s;
+  min-height: 200px;
+}
+
+/* رقم الكرت */
+.process-card .num {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #888;
+  font-size: 18px;
+}
+
+/* النص */
+.process-card p {
+  font-size: 16px;
+  margin-top: 40px;
+}
+
+/* الكرت المميز */
+.process-card.active {
+  transform: translateY(-40px);
+  background: linear-gradient(145deg, #1c1c1c, #2a2a2a);
+}
+
+/* hover */
+.process-card:hover {
+  transform: translateY(-15px);
+}
+
+/* زر الدائرة */
+.start-btn {
+  width: 100px;
+  height: 100px;
+  border: 1px solid #555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #fff;
+  color: #000;
+}
+</style>
+<body>
+    
+
+
+<section class="process-section">
+  <div class="container text-center">
+
+    <h6 class="subtitle">OUR</h6>
+    <h2 class="title">CREATIVE <span>PROCESS</span></h2>
+
+    <div class="row justify-content-center align-items-end mt-5 g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-3">
+        <div class="process-card">
+          <div class="num">01</div>
+          <p>Analyze<br>Your Goals</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3">
+        <div class="process-card">
+          <div class="num">02</div>
+          <p>Create Your<br>Show</p>
+        </div>
+      </div>
+
+      <!-- Center Card -->
+      <div class="col-md-3">
+        <div class="process-card active">
+          <div class="num">03</div>
+          <p>Structured Content<br>Recordings</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3">
+        <div class="process-card">
+          <div class="num">04</div>
+          <p>Publish<br>& Grow</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- زر دائري -->
+    <div class="start-btn mt-5">
+      LET'S<br>START
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
+
+
+    <script>
+   const steps = document.querySelectorAll('.step');
+
+window.addEventListener('scroll', () => {
+  steps.forEach(step => {
+    const top = step.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+
+    if (top < screen - 100) {
+      step.style.opacity = 1;
+      step.style.transform = "translateY(0)";
+    }
+  });
+});
+
+</script>
+</body>
+
+
+</html>

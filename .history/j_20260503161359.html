@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Section */
+.process {
+  padding: 120px 20px;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Steps Grid */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* Step */
+.step {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 0.6s ease;
+}
+
+.step h2 {
+  font-size: 60px;
+  margin: 0;
+  opacity: 0.25;
+}
+
+.step h4 {
+  font-size: 18px;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+/* Button */
+.cta {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.circle-btn {
+  width: 150px;
+  height: 150px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.circle-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Description */
+.description {
+  margin-top: 80px;
+  max-width: 700px;
+}
+
+.description p {
+  color: #ccc;
+  line-height: 1.7;
+  font-size: 16px;
+}
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.process {
+  padding: 120px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.step h2 {
+  font-size: 60px;
+  opacity: 0.2;
+}
+
+.step h4 {
+  font-size: 18px;
+}
+
+.description {
+  margin-top: 80px;
+  max-width: 700px;
+  color: #ccc;
+}
+</style>
+<body>
+    
+
+<section class="process">
+
+  <div class="container">
+
+    <!-- Steps -->
+    <div class="steps">
+      <div class="step">
+        <h2>01</h2>
+        <h4>Analyze Your Goals</h4>
+      </div>
+
+      <div class="step">
+        <h2>02</h2>
+        <h4>Create Your Show</h4>
+      </div>
+
+      <div class="step">
+        <h2>03</h2>
+        <h4>Staffed Content Recordings</h4>
+      </div>
+
+      <div class="step">
+        <h2>04</h2>
+        <h4>Publish <br>& Grow</h4>
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="cta">
+      <a href="https://calendly.com/psbrands/discovery-meeting" target="_blank" class="circle-btn">
+        <span>Let's Start</span>
+      </a>
+    </div>
+
+    <!-- Description -->
+    <div class="description">
+      <p>
+        At PS Studios, we help you analyze and build your show with intention.
+        From clarifying your goals to showcasing your unique voice, we focus on
+        quality content creation that captivates your audience. Whether you’re
+        just starting or ready to scale, we provide the tools and strategy to
+        help you grow your show with confidence.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    <script>
+   const steps = document.querySelectorAll('.step');
+
+window.addEventListener('scroll', () => {
+  steps.forEach(step => {
+    const top = step.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+
+    if (top < screen - 100) {
+      step.style.opacity = 1;
+      step.style.transform = "translateY(0)";
+    }
+  });
+});
+
+</script>
+</body>
+
+
+</html>

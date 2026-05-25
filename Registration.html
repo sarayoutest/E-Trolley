@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Trolley | Build Your Store</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/css/intlTelInput.css">
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/intlTelInput.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/utils.js"></script> 
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/style1.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+@media (max-width: 767px) {
+    
+    body .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+        display: block !important;
+    }
+
+    body .row, body .col-lg-6, body .col-md-12 {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body div[style*="display: flex"] {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        width: 100% !important;
+    }
+
+    body .input_creat, 
+    body .form-control, 
+    body input[type="text"], 
+    body input[type="password"], 
+    body select {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-bottom: 15px !important;
+        box-sizing: border-box !important;
+    }
+
+    body div.container[style*="display: flex"] a {
+        padding-left: 1!important;
+        margin-right: 0 !important;
+        justify-content: flex-start !important;
+        text-align: left !important;
+        width: 100% !important;
+        margin-bottom: 8px !important;
+    }
+
+    body .container[style*="margin-right: 181px"] {
+        margin-right: 0 !important;
+        text-align: left !important; 
+        display: flex !important;
+        align-items: flex-start !important; 
+        gap: 10px; 
+        padding-top: 10px;
+    }
+
+    body .form-check-input {
+        margin: 5px 0 0 0 !important; 
+        flex-shrink: 0; 
+    }
+
+    body .form-check-label {
+        text-align: left !important;
+        font-size: 14px !important;
+        line-height: 1.4;
+    }
+
+    body .custom-btn {
+        width: 100% !important;
+        max-width: 100% !important; 
+        margin-top: 20px !important;
+        margin-bottom: 100px !important; 
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding: 12px !important;
+    }
+
+
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+  padding-right: 25px !important; /* مساحة للنص فقط */
+}
+
+/* السهم المخصص */
+.select-wrapper::after {
+  content: "▼";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 12px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container hero-section">
+    <div class="row ">
+<h1 class="fw-bold " style="margin-bottom: 50px;">Registration</h1>
+        <!-- LEFT SIDE -->
+        <div class="col-lg-6 col-md-12 px-4">
+
+
+<input type="text" id="name" class="form-control input_creat"  placeholder="store Owner Name *"
+>
+<input type="text" id="name" class="form-control input_creat"  placeholder="Store Name In Arabic *"
+>
+
+<input type="text" id="name" class="form-control input_creat"  placeholder="Store Name In English *"
+>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="col-lg-6 col-md-12 mt-5 mt-lg-0">
+
+     <div class="select-wrapper  me-md-3"   >
+  <select id="Select a country" class="form-control input_creat">
+    <option value="">Select a Type*</option>
+    <option value="+966"> السعودية</option>
+    <option value="+971"> الإمارات</option>
+    <option value="+965"> الكويت</option>
+    <option value="+974"> قطر</option>
+    <option value="+968"> عُمان</option>
+  </select>
+</div>
+</select>
+
+
+<input type="password" id="name" class="form-control input_creat"  placeholder="Password *"
+>
+
+<input type="password" id="name" class="form-control input_creat"  placeholder="SConfirm Password*"
+>
+
+        </div>
+
+    </div>
+    
+    
+</div>
+<div class="container" style="display: flex;">
+  <a href="#" style="display: flex; align-items: center; justify-content: center; padding-left: 20px; margin-right: 20px; color: var(--primary); font-weight: bold;">
+    https://etrolley.net/store
+  </a>
+
+  <input type="text" id="name" class="form-control input_creat" placeholder="Slug *">
+ 
+</div>
+<div class="container" style="    margin-right: 181px; text-align: center;">
+      <input class="form-check-input" type="checkbox" id="agreeCheck">
+    <label class="form-check-label text-muted" for="agreeCheck" style="font-size: 16px;">
+       write Your Store Name Without point or Comma ex: happy store
+    </label>
+
+</div>
+<div class="container  py-4  " style="margin-top: 20px;  ">
+        <button onclick="window.location.href='Coupon Code.html'" 
+       class=" custom-btn" style="background-color: var(--primary); text-align: center  ;  ">
+                 <span >Continue →</span>
+            </button>
+</div>
+
+
+<script>
+
+const inputs = document.querySelectorAll(".otp-input");
+inputs.forEach((input, index) => {
+    input.addEventListener("input", () => {
+        if (input.value.length === 1 && index < inputs.length - 1) {
+            inputs[index + 1].focus();
+        }
+    });
+
+    input.addEventListener("keydown", (e) => {
+        if (e.key === "Backspace" && input.value === "" && index > 0) {
+            inputs[index - 1].focus();
+        }
+    });
+});
+
+// Resend Timer
+let resendBtn = document.getElementById("resendBtn");
+let timer = 30; // 30 seconds
+let interval = setInterval(() => {
+  resendBtn.textContent = `Resend Code after: ${timer}s` // لكل الحالات
+
+    timer--;
+    if (timer < 0) {
+        clearInterval(interval);
+        resendBtn.textContent = "Resend Code after:";
+        resendBtn.disabled = false;
+    }
+}, 1000);
+
+resendBtn.addEventListener("click", () => {
+    // عند الضغط على resend يمكن إضافة وظيفة إرسال الكود
+    timer = 30;
+    resendBtn.disabled = true;
+    interval = setInterval(() => {
+    resendBtn.textContent = `Resend Code after: ${timer}s` // لكل الحالات
+
+        timer--;
+        if (timer < 0) {
+            clearInterval(interval);
+       resendBtn.textContent = `Resend Code after: ${timer}s` // لكل الحالات
+
+            resendBtn.disabled = false;
+        }
+    }, 1000);
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

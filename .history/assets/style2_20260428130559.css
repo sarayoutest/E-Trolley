@@ -1,0 +1,709 @@
+body {
+  padding-bottom: 300px; /* عدّل حسب ارتفاع الفوتر */
+  margin: 0;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.main-container {
+  width: 100%;
+  margin: 0;
+}
+.container {
+  width: 100%; /* يأخذ العرض كاملاً في الجوال */
+  margin-left: auto; /* للتوسيط من اليسار */
+  margin-right: auto; /* للتوسيط من اليمين */
+  padding-left: 20px; /* هوامش داخلية لعدم التصاق المحتوى بالأطراف */
+  padding-right: 20px;
+  max-width: 1320px; /* هذا هو الرقم السحري لشاشات 1920 */
+}
+
+:root {
+  --primary: rgba(49, 108, 107, 1);
+  --muted: rgba(85, 85, 85, 1);
+  --soft-shadow: 0 8px 30px rgba(45, 63, 80, 0.08);
+  --font-stabil: "Stabil Grotesk";
+  /* --swm-body-font-family: 'DM Sans';
+    --swm-headings-font-family: 'Unbounded';
+    --swm-headings-font-style: normal !important;
+    --swm-headings-font-weight: 700;
+    --swm-headings-letter-spacing: 0em;
+        --swm-h4-font-size-1024: 30px;
+    --swm-h4-line-height-1024: 1.15em; */
+}
+
+/* footer { */
+  /* position: relative;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background: #fff;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding-top: 40px; */
+  /* color: #333; */
+  /* opacity: 0; */
+
+/* } */
+
+/* يظهر عند الوصول */
+/* footer.visible {
+  opacity: 1;
+  transform: translateY(0);
+} */
+
+.footer-sticky {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+height: 430px;
+  background: #fff;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+padding-bottom: 30px; /* مسافة صغيرة فقط */
+  box-sizing: border-box; /* مهم جداً */
+  overflow-y: auto; /* اسكر*/
+  overflow: hidden;  
+}
+.footer-wrap {
+  padding-bottom: 20px; /* مسافة إضافية */
+  height: 100%;
+  overflow-y: auto;
+}
+
+.footer-sticky.reveal {
+  transform: translateY(0);
+}
+
+.footer-reveal-wrapper {
+  position: relative;
+  z-index: 2;
+
+  background: hsl(0, 0%, 100%);
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+
+margin-bottom: 350px;
+  
+  padding-bottom: 160px; 
+}
+
+body, main {
+  padding-bottom: 100px;
+}
+/* ============ SECTION WRAPPER ============ */
+
+.vision-slides-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.full-vision {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+/* الشرائح */
+
+.icon-title-section-2 {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* الصفحة */
+body {
+  overflow-x: hidden;
+}
+
+.slidee {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-wrapper-box {
+  flex: 1.2;
+
+  overflow: hidden;
+}
+
+.image-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 34px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* تنسيق النصوص */
+.main-title {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: inherit;
+  letter-spacing: -1px;
+}
+
+.bottom-content {
+  display: flex;
+  align-items: flex-end;
+  /* gap: 70px; */
+  justify-content: space-between; /* توزيع الرقم لليسار والنص لليمين */
+  gap: 40px;
+}
+
+.step-number-outline {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 80px; /* حجم كبير */
+  font-weight: 900;
+  color: transparent; /* إخفاء لون الملء */
+  -webkit-text-stroke: 1px rgba(85, 85, 85, 1);
+  line-height: 1;
+  text-rendering: optimizeLegibility;
+
+  font-family: "Unbounded", sans-serif;
+}
+
+.slide-number {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 800;
+  line-height: 0.8;
+  margin-top: -9px;
+  font-weight: bold;
+  color: transparent;
+
+  -webkit-text-stroke: 1px #007bff; /* تأثير الـ Outline */
+}
+
+.outline-white {
+  -webkit-text-stroke: 1px #007bff;
+}
+
+/* الألوان الأساسية */
+.bg-teal {
+  background-color: #2c5f5e !important; /* اللون الأخضر الزيتي من صورتك */
+}
+
+.bg-white {
+  background-color: #ffffff !important;
+}
+
+.text-white {
+  color: #ffffff !important;
+}
+.text-dark {
+  color: #000000 !important;
+}
+
+.outline-dark {
+  color: transparent !important;
+  -webkit-text-stroke: 1px rgba(85, 85, 85, 1);
+}
+
+/* تنسيق قسم الصورة */
+.col1.image {
+  flex: 1;
+  min-height: 450px;
+}
+
+.description-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  max-width: 90%;
+  text-align: left;
+}
+/* تنسيق النص السفلي العريض */
+.custom-step-text {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800; /* خط عريض جداً */
+  line-height: 1.1; /* تقليل المسافة بين الأسطر */
+  text-transform: capitalize;
+  font-family: "Arial Black", Gadget, sans-serif;
+}
+.bg-white .description-text p {
+  color: #333; /* نص أغمق قليلاً في الخلفية البيضاء للوضوح */
+}
+.description-text {
+  max-width: 350px;
+}
+/* صندوق المحتوى */
+.content-container {
+  flex: 1;
+  padding: 30px;
+  border-radius: 40px; /* انحناء خاص بصندوق النص */
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* --- تنسيق الكمبيوتر (Desktop) --- */
+.main-hero-img {
+  position: absolute;
+  right: 100px; /* مكانها الأصلي على اليمين */
+  top: 108px;
+  width: 300px;
+  z-index: 10;
+}
+
+/* الحاوية الكبرى نجعلها شفافة وبدون حدود */
+.slide-inner {
+  width: min(1400px, 92vw);
+  height: 650px;
+  max-width: 1400px;
+  border-radius: 50px;
+  background: transparent !important;
+  box-shadow: none !important;
+  position: relative;
+  overflow: visible !important;
+}
+
+/* تعديل الصف لعمل المسافة */
+.custom-row {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  gap: 30px; /* هذه هي المسافة التي طلبتها بين الصورة والنص */
+}
+
+/* تنسيق كارت الصورة */
+.image-wrapper-box {
+  flex: 1.2;
+
+  border-radius: 50px; /* الانحناء المطلوب */
+
+  overflow: hidden;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); /* ظل خفيف */
+}
+
+/* تنسيق كارت المحتوى */
+.content-container {
+  /* flex: 1; */
+  padding: 40px;
+  background: #2c5f5e; /* نفس لون خلفية كارت الصورة */
+  border-radius: 50px; /* نفس الانحناء */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.steps-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .service-card {
+    min-width: 100px;
+  }
+
+  .step-number {
+    font-size: 36px;
+  }
+
+  .step-title {
+    font-size: 16px;
+  }
+
+  .start-btn {
+    position: static;
+    margin: 20px auto 0;
+    transform: none;
+  }
+
+  .steps-wrapper {
+    max-width: 90%;
+  }
+  .mobile-btn-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+  }
+
+  .mobile-btn-container a {
+    width: 90px !important;
+    height: 90px !important;
+    font-size: 16px !important;
+  }
+  .service-card {
+    flex: 0 0 100%;
+  }
+  .services-slider {
+    padding-right: 0px; /* يظهر نص الكرت الرابع */
+  }
+  .img_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .img_text img {
+    width: 120px !important;
+  }
+
+  .img_text p {
+    font-size: 14px;
+  }
+  .vision-slides-container {
+    overflow: hidden;
+  }
+
+  .slide-inner {
+    height: 100vh;
+    border-radius: 25px;
+  }
+
+  .image-wrapper-box {
+    height: 220px;
+  }
+
+  .slide-number {
+    font-size: 3rem;
+  }
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 992px) {
+  .custom-row {
+    flex-direction: column;
+    gap: 20px; /* مسافة رأسية في الموبايل */
+  }
+  .image-wrapper-box,
+  .content-container {
+    height: auto;
+    flex: none;
+  }
+  .slide-inner {
+    height: 90vh; /* زيادة الارتفاع في الموبايل */
+    flex-direction: column;
+  }
+
+  .image-wrapper-box {
+    height: 40%; /* تحديد ارتفاع الصورة لترك مساحة للنص */
+  }
+  .image-container img {
+    width: 100%;
+    height: auto;
+  }
+  .content-container {
+    text-align: center;
+  }
+  .hero-title {
+    font-size: 1.6rem !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .btn-create {
+    display: block !important;
+    margin: 20px auto !important; /* لتوسيط الزر */
+    width: fit-content;
+  }
+
+  /* إصلاح الصورة في الجوال لتظهر تحت الزر بدلاً من الاختفاء أو التداخل */
+  .mock-laptop.fixed-slide-image {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin-top: 20px;
+  }
+
+  .main-hero-img {
+    position: relative !important; /* إلغاء التموضع المطلق في الجوال فقط */
+    right: auto !important;
+    top: auto !important;
+    width: 260px !important; /* حجم مناسب للموبايل */
+    margin: 0 auto !important;
+  }
+
+  /* توسيط قسم الـ QR */
+  .hero .col-lg-3 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .carousel-watermark {
+    display: none; /* إخفاء النص الخلفي لعدم تداخل الخطوط */
+  }
+  .slide-inner {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .custom-row {
+    flex-direction: column;
+  }
+
+  .content-container {
+    padding: 40px;
+  }
+
+  .bottom-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* لضمان ترتيب الصورة فوق المحتوى */
+  .custom-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10; /* إلغاء الفجوة الكبيرة بين الصورة والمحتوى */
+  }
+
+  .image-wrapper-box,
+  .image-container,
+  .image-container img {
+    border-radius: 0 !important; /* إلغاء الحواف الدائرية تماماً */
+    width: 100%;
+    height: auto;
+    margin-bottom: 0; /* لمنع وجود فراغ تحت الصورة */
+    display: block;
+  }
+
+  .content-container {
+    padding: 25px;
+    height: 350px;
+    text-align: left; /* المحاذاة لليسار كما في الصورة */
+    border-radius: 20px 20px; /* تدوير الحواف السفلية */
+  }
+  /* الحاوية التي تجمع الرقم والنص */
+  .bottom-content {
+    display: flex !important;
+    flex-direction: row !important; /* إجبار العناصر لتكون بجانب بعضها */
+    flex-wrap: nowrap !important; /* منع الالتفاف نهائياً */
+    align-items: center; /* محاذاة الرقم مع النص عمودياً */
+    gap: 15px; /* المسافة بين الرقم والنص */
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .main-title {
+    font-size: 15px;
+    margin-bottom: 25px;
+    line-height: 1.4;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  .slide-number {
+    flex-shrink: 0; /* منع الرقم من الانضغاط أو التشويه */
+    white-space: nowrap; /* منع الرقم من الانقسام */
+    margin-bottom: 0 !important; /* إزالة الهوامش التي قد تسبب خلل في المحاذاة */
+    font-size: 45px;
+    font-weight: bold; /* يمكنك التحكم في حجمه ليناسب الشاشة */
+  }
+  .description-text {
+    flex-grow: 1; /* جعل النص يأخذ المساحة المتبقية */
+    min-width: 0; /* ضروري لمنع المحتوى من تمديد الحاوية */
+  }
+
+  .description-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    margin-bottom: 0;
+    /* white-space: nowrap; */
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* ===== Mobile فقط ===== */
+@media (max-width: 768px) {
+  .creative-title span {
+    margin-bottom: 10px !important;
+  }
+
+  .creative-title .sub-text {
+    margin-bottom: 40px !important;
+  }
+
+  .steps-section {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+
+  .step-card {
+    min-height: 220px !important;
+    padding: 20px !important;
+  }
+
+  .custom-step-text {
+    font-size: 14px !important;
+    line-height: 1.4;
+  }
+
+  /* ترتيب الكروت */
+  .row.g-4 {
+    gap: 20px !important;
+  }
+
+  /* الزر الدائري */
+  .desktop-only-btn {
+    position: static !important;
+    transform: none !important;
+    margin-top: 20px;
+  }
+
+  .circle-btn {
+    width: 110px !important;
+    height: 110px !important;
+    font-size: 14px !important;
+  }
+
+  /* يخلي الزر يجي بعد الكارد الثالث مباشرة */
+  .card_spaical {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* الصورة والنص تحت */
+  .img_text {
+    margin-top: 60px !important;
+    text-align: center;
+  }
+
+  .img_text img {
+    width: 150px !important;
+  }
+
+  .img_text p {
+    font-size: 14px !important;
+    line-height: 1.6;
+  }
+
+  /* العنوان العلوي */
+  h4 {
+    font-size: 16px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .creative-title {
+    font-size: 28px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .outline-text {
+    display: inline !important;
+    font-size: large;
+  }
+  .main-text {
+    display: inline !important;
+    font-size: large;
+  }
+  .sub-text {
+    display: inline !important;
+  }
+  .step-card {
+    border-radius: 25px !important;
+    padding: 12px 10px !important;
+    min-height: unset !important;
+    height: auto !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .step-number-outline {
+    font-size: medium;
+    margin-bottom: 20px;
+  }
+
+  .step-content {
+    margin-top: 40px !important;
+    font-size: small;
+  }
+
+  .custom-step-text {
+    font-size: 15px !important;
+    line-height: 1.5;
+  }
+  .custom-step-text br {
+    display: none;
+  }
+
+  .custom-step-text {
+    white-space: normal;
+  }
+  .step-card {
+    width: 100% !important;
+    min-height: auto !important;
+  }
+
+  /* يلغي التمدد الغلط */
+  .row.g-4 > div {
+    display: block !important;
+  }
+
+  .step-card {
+    order: 1;
+  }
+
+  .card_spaical {
+    position: relative !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .desktop-only-btn {
+    position: static !important; /* أهم سطر */
+    transform: none !important;
+    bottom: auto !important;
+    margin-top: 20px;
+    display: block !important;
+    text-align: center;
+  }
+
+  .circle-btn {
+    width: 110px !important;
+    height: 110px !important;
+    margin: auto;
+    font-size: 14px !important;
+  }
+}
+.footer-social {
+  display: flex;
+  gap: 5px;
+  flex-wrap: nowrap;
+  margin-bottom: 3px;
+  align-items: center;
+}
+
+
